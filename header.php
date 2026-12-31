@@ -1,5 +1,10 @@
 <?php
-$menu = ['index.php' => 'Peralatan', 'report.php' => 'Laporan'];
+$menu = [
+    'index.php' => 'Peralatan',
+    'report.php' => 'Laporan',
+    'loan_form.php' => 'Pinjam',
+    'loans.php' => 'Pinjaman',
+];
 ?>
 <!DOCTYPE html>
 <html lang="ms">
